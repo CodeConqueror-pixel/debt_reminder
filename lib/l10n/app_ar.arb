@@ -1,0 +1,260 @@
+{
+  "@@locale": "ar",
+  "appTitle": "تذكير الديون",
+  "@appTitle": {
+    "description": "Application display name"
+  },
+  "bootstrapReadyMessage": "تذكير الديون — الأساس البرمجي جاهز",
+  "@bootstrapReadyMessage": {
+    "description": "Temporary Phase 1 placeholder message"
+  },
+  "navDashboard": "لوحة التحكم",
+  "@navDashboard": {
+    "description": "Navigation label for Dashboard"
+  },
+  "navCustomers": "العملاء",
+  "@navCustomers": {
+    "description": "Navigation label for Customers"
+  },
+  "navDebts": "الديون",
+  "@navDebts": {
+    "description": "Navigation label for Debts"
+  },
+  "navImports": "استيراد إكسل",
+  "@navImports": {
+    "description": "Navigation label for Excel Import"
+  },
+  "navMessages": "الرسائل",
+  "@navMessages": {
+    "description": "Navigation label for Message Templates and Messages"
+  },
+  "navCampaigns": "الحملات",
+  "@navCampaigns": {
+    "description": "Navigation label for Campaigns"
+  },
+  "navHistory": "السجل",
+  "@navHistory": {
+    "description": "Navigation label for Sending History"
+  },
+  "navReports": "التقارير",
+  "@navReports": {
+    "description": "Navigation label for Reports"
+  },
+  "navSettings": "الإعدادات",
+  "@navSettings": {
+    "description": "Navigation label for Settings"
+  },
+  "actionSave": "حفظ",
+  "@actionSave": {
+    "description": "Save action label"
+  },
+  "actionCancel": "إلغاء",
+  "@actionCancel": {
+    "description": "Cancel action label"
+  },
+  "actionConfirm": "تأكيد",
+  "@actionConfirm": {
+    "description": "Confirm action label"
+  },
+  "actionRetry": "إعادة المحاولة",
+  "@actionRetry": {
+    "description": "Retry action label"
+  },
+  "actionDelete": "حذف",
+  "@actionDelete": {
+    "description": "Delete action label"
+  },
+  "actionSearch": "بحث",
+  "@actionSearch": {
+    "description": "Search action label"
+  },
+  "actionExport": "تصدير",
+  "@actionExport": {
+    "description": "Export action label"
+  },
+  "actionStartSending": "بدء الإرسال",
+  "@actionStartSending": {
+    "description": "Start campaign dispatch button label"
+  },
+  "stateLoading": "جاري التحميل...",
+  "@stateLoading": {
+    "description": "Generic loading indicator message"
+  },
+  "stateEmpty": "لا توجد بيانات حالياً",
+  "@stateEmpty": {
+    "description": "Generic empty state message"
+  },
+  "stateErrorGeneric": "حدث خطأ غير متوقع. يرجى المحاولة مرة أخرى.",
+  "@stateErrorGeneric": {
+    "description": "Generic error state message"
+  },
+  "routeNotFound": "الصفحة غير موجودة: {route}",
+  "@routeNotFound": {
+    "description": "Message displayed when a route does not exist",
+    "placeholders": {
+      "route": {
+        "type": "String"
+      }
+    }
+  },
+  "validationRequiredField": "هذا الحقل مطلوب",
+  "@validationRequiredField": {
+    "description": "Validation error for empty required input"
+  },
+  "validationPhoneEmpty": "يرجى إدخال رقم الهاتف",
+  "@validationPhoneEmpty": {
+    "description": "Validation error when phone input is empty"
+  },
+  "validationPhoneInvalid": "رقم الهاتف غير صالح",
+  "@validationPhoneInvalid": {
+    "description": "Validation error when phone number is invalid"
+  },
+  "validationPhoneIncomplete": "رقم الهاتف غير مكتمل",
+  "@validationPhoneIncomplete": {
+    "description": "Validation error when phone number is too short or incomplete"
+  },
+  "validationPhoneAmbiguous": "رقم الهاتف غير واضح أو يفتقر إلى رمز الدولة الدولي",
+  "@validationPhoneAmbiguous": {
+    "description": "Validation error when phone number is ambiguous"
+  },
+  "validationAmountInvalid": "قيمة المبلغ غير صالحة",
+  "@validationAmountInvalid": {
+    "description": "Validation error for malformed monetary amount"
+  },
+  "validationAmountNegativeOrZero": "يجب أن يكون مبلغ الدين أكبر من صفر",
+  "@validationAmountNegativeOrZero": {
+    "description": "Validation error when debt amount is zero or negative"
+  },
+  "designSystemPreviewTitle": "معاينة نظام التصميم",
+  "@designSystemPreviewTitle": {
+    "description": "Title of the design system preview screen"
+  },
+  "openDesignSystemPreview": "فتح معاينة نظام التصميم",
+  "@openDesignSystemPreview": {
+    "description": "Button label to open the design system preview screen"
+  },
+  "themeModeLabel": "مظهر التطبيق",
+  "@themeModeLabel": {
+    "description": "Label for theme mode selector"
+  },
+  "themeSystem": "النظام",
+  "@themeSystem": {
+    "description": "System theme mode option"
+  },
+  "themeLight": "فاتح",
+  "@themeLight": {
+    "description": "Light theme mode option"
+  },
+  "themeDark": "داكن",
+  "@themeDark": {
+    "description": "Dark theme mode option"
+  },
+  "languageSwitchLabel": "اللغة",
+  "@languageSwitchLabel": {
+    "description": "Label for language selector"
+  },
+  "languageArabic": "العربية",
+  "@languageArabic": {
+    "description": "Arabic language label"
+  },
+  "languageEnglish": "English",
+  "@languageEnglish": {
+    "description": "English language label"
+  },
+  "previewButtonsSection": "الأزرار",
+  "@previewButtonsSection": {
+    "description": "Preview section header for buttons"
+  },
+  "previewInputsSection": "حقول الإدخال والبطاقات",
+  "@previewInputsSection": {
+    "description": "Preview section header for inputs and cards"
+  },
+  "previewBadgesSection": "شارات الحالة",
+  "@previewBadgesSection": {
+    "description": "Preview section header for status badges"
+  },
+  "previewStatesSection": "حالات الواجهة",
+  "@previewStatesSection": {
+    "description": "Preview section header for empty, loading, and error states"
+  },
+  "previewDialogSection": "نوافذ التأكيد",
+  "@previewDialogSection": {
+    "description": "Preview section header for confirmation dialogs"
+  },
+  "previewLoadingButton": "جاري التنفيذ...",
+  "@previewLoadingButton": {
+    "description": "Label shown on loading button demo"
+  },
+  "previewDisabledButton": "زر معطّل",
+  "@previewDisabledButton": {
+    "description": "Label shown on disabled button demo"
+  },
+  "previewShowDialogButton": "عرض نافذة التأكيد",
+  "@previewShowDialogButton": {
+    "description": "Button label to open confirmation dialog demo"
+  },
+  "previewConfirmDialogTitle": "تأكيد إرسال الحملة",
+  "@previewConfirmDialogTitle": {
+    "description": "Demo confirmation dialog title"
+  },
+  "previewConfirmDialogMessage": "سيتم إرسال تذكيرات الديون إلى العملاء المؤهلين بعد المراجعة. هل تريد المتابعة؟",
+  "@previewConfirmDialogMessage": {
+    "description": "Demo confirmation dialog body message"
+  },
+  "previewDialogConfirmed": "تم تأكيد الإجراء",
+  "@previewDialogConfirmed": {
+    "description": "Snackbar feedback when demo confirmation dialog is confirmed"
+  },
+  "previewSampleNameLabel": "اسم العميل",
+  "@previewSampleNameLabel": {
+    "description": "Sample customer name input label"
+  },
+  "previewSampleNameHint": "أدخل اسم العميل",
+  "@previewSampleNameHint": {
+    "description": "Sample customer name input hint"
+  },
+  "previewSamplePhoneLabel": "رقم الهاتف",
+  "@previewSamplePhoneLabel": {
+    "description": "Sample phone input label"
+  },
+  "previewSamplePhoneHint": "+967771234567",
+  "@previewSamplePhoneHint": {
+    "description": "Sample phone input hint"
+  },
+  "previewSampleAmountLabel": "مبلغ الدين (ر.ي)",
+  "@previewSampleAmountLabel": {
+    "description": "Sample debt amount input label"
+  },
+  "previewSampleAmountHint": "15000.00",
+  "@previewSampleAmountHint": {
+    "description": "Sample debt amount input hint"
+  },
+  "previewCardTitle": "ملخص سجل عميل تجريبي",
+  "@previewCardTitle": {
+    "description": "Sample card title in design system preview"
+  },
+  "previewCardSubtitle": "مثال يوضح تنسيق البطاقة والتسلسل البصري للنصوص",
+  "@previewCardSubtitle": {
+    "description": "Sample card subtitle in design system preview"
+  },
+  "statusSuccess": "تم التسليم",
+  "@statusSuccess": {
+    "description": "Success status badge demo label"
+  },
+  "statusWarning": "قيد المراجعة",
+  "@statusWarning": {
+    "description": "Warning status badge demo label"
+  },
+  "statusError": "فشل الإرسال",
+  "@statusError": {
+    "description": "Error status badge demo label"
+  },
+  "statusInfo": "قيد التنفيذ",
+  "@statusInfo": {
+    "description": "Info status badge demo label"
+  },
+  "statusNeutral": "مسودة",
+  "@statusNeutral": {
+    "description": "Neutral status badge demo label"
+  }
+}
